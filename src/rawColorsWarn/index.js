@@ -49,7 +49,7 @@ const shouldSkipFile = (file) =>
     (file || '').match(/story|stories|doc|.md|spec|test/);
 
 /**
-  * Detects whether the diff has any raw colros.
+  * Detects whether the diff has any raw colors.
   * @param {String} str
   * @returns {Boolean}
   */

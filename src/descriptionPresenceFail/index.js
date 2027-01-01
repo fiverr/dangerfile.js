@@ -1,5 +1,5 @@
 /**
- * Danger message warning.
+ * Danger message failure.
  * @constant
  * @type {String}
  * @default

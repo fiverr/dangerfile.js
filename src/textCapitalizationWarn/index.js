@@ -9,7 +9,7 @@ Please make sure you are not violating any localization rule when consuming "cap
 </i> 🌐`;
 
 /**
- * Return true if .css/.scss/.js/.ts files found and it's not a test
+ * Return true if .js/.ts files found and it's not a test
  * @param {String} file - modified file.
  * @returns {Boolean}
  */
